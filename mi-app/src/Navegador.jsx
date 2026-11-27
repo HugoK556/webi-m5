@@ -25,7 +25,7 @@ function Navegador() {
         </a>
 
         <div className="hidden items-center gap-6 md:flex">
-          {/* hidden para ocultar los enlaces en mobil */}
+          {/* hidden para ocultar los enlaces en movil */}
           {/* md:flex los muestra en pantallas grandes */}
           <a href="#inicio" className="hover:text-zelda-green dark:hover:text-zelda-gold">
             Inicio
