@@ -1,5 +1,28 @@
+/* MISION 5 - PIXEL PERFECT / HUGO COBOS GUTIERREZ INSO3ºB */
+
 @import "tailwindcss";
 
+@custom-variant dark (&:where(.dark, .dark *));
+/* Activa los estilos dark cuando html tenga la clase dark */
+
 @theme {
-  /* Aqui definiremos los colores, fuentes y espaciados */
+  --color-zelda-green: green;
+  --color-zelda-dark-green: darkgreen;
+  --color-zelda-yellow: yellow;
+  --color-zelda-beige: beige;
+  --color-zelda-dark: grey;
+
+  --animate-entrada: entrada 1s;
+
+  @keyframes entrada {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
 }
