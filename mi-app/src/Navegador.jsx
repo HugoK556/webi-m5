@@ -20,14 +20,14 @@ function Navegador() {
         {/* mx-auto centra horizonalmente */}
         {/* justify-between deja espacio entre los elementos */}
 
-        <a className="text-xl font-bold text-zelda-green dark:text-zelda-yellow"> 
+        <a href="#inicio" className="text-xl font-bold text-zelda-green dark:text-zelda-yellow"> 
           BOTW
         </a>
 
         <div className="hidden items-center gap-6 md:flex">
           {/* hidden para ocultar los enlaces en movil */}
           {/* md:flex los muestra en pantallas grandes */}
-          <a href="#inicio" className="hover:text-zelda-green dark:hover:text-zelda-gold">
+          <a href="#inicio" className="hover:text-zelda-green dark:hover:text-zelda-yellow">
             Inicio
           </a>
 

@@ -19,7 +19,7 @@ function Juego() {
           </p>
         </div>
 
-        <div className="flex min-h-64 items-center justify-center rounded-lg bg-zelda-beige p-8 text-center dark:bg-gray-500">
+        <div className="flex min-h-64 items-center justify-center rounded-lg bg-zelda-beige p-8 text-center dark:bg-zelda-dark">
           {/* centro el contenido horizontal y verticalmente y establezco una altura minima */}
           <p className="text-4xl font-bold text-zelda-green dark:text-zelda-yellow">
               HYRULE

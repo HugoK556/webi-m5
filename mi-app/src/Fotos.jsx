@@ -32,7 +32,7 @@ function Fotos() {
     >
       <div className="mx-auto max-w-7xl"> {/* Contenido centrado y no crecera mas de 7xl */}
         <div>
-          <h2 className="mb-6 text-3xl font-bold text-zelda-green dark:text-zelda-yellow md:-4xl">
+          <h2 className="mb-6 text-3xl font-bold text-zelda-green dark:text-zelda-yellow md:text-4xl">
             VIVE LA EXPERIENCIA
           </h2>
         </div>
